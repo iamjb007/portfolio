@@ -1,0 +1,25 @@
+Jadumani
+Research Scholar | AI/ML Developer
+
+Summary
+Research scholar working on Artificial Intelligence, Machine Learning, Computer Vision, Edge AI, and Deep Learning research. Focused on intelligent systems, environmental monitoring, plant disease detection, and edge-assisted AI systems.
+
+Core Areas
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- Deep Learning
+- Edge AI
+- Intelligent Monitoring Systems
+
+Selected Research Themes
+- Plant disease detection using computer vision
+- Environmental monitoring with AI-driven analytics
+- Edge-assisted intelligent systems
+
+Portfolio Links
+- GitHub: https://github.com/username
+- LinkedIn: https://www.linkedin.com/in/username
+- Email: jadumani@example.com
+
+Replace placeholder links and contact details with your real information before sharing widely.

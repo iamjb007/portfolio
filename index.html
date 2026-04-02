@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadumani | Research Scholar and AI/ML Developer portfolio featuring research, projects, publications, and contact details.">
+  <title>Jadumani | AI/ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#home">Jadumani</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="assets/Jadumani_Resume.txt" download>Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="glass hero-card reveal">
+          <p class="eyebrow">Research Scholar | AI/ML Developer</p>
+          <h1>Jadumani</h1>
+          <p class="hero-text">
+            I work on Artificial Intelligence, Machine Learning, Computer Vision, Edge AI, and Deep Learning research.
+            My work focuses on intelligent systems, environmental monitoring, plant disease detection, and edge-assisted AI systems.
+          </p>
+          <div class="typing-wrap">
+            <span class="typing-prefix">Role:</span>
+            <span class="typing-text" id="typing-text" aria-live="polite"></span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="assets/Jadumani_Resume.txt" download>Download Resume</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>AI Systems</strong>
+              <span>Vision, edge, automation</span>
+            </div>
+            <div>
+              <strong>Research Focus</strong>
+              <span>Applied ML for real-world impact</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="glass visual-card">
+            <p class="visual-kicker">Current Research Themes</p>
+            <ul class="visual-list">
+              <li>Computer vision pipelines for environmental intelligence</li>
+              <li>Plant disease detection with edge-assisted AI</li>
+              <li>Smart monitoring systems powered by deep learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Research-driven engineering for intelligent systems</h2>
+          <p>
+            I combine academic research with practical AI engineering to build efficient, adaptive, and deployable solutions.
+            My interests span computer vision, model optimization, embedded intelligence, and data-driven environmental monitoring.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass info-card reveal">
+            <h3>Bio</h3>
+            <p>
+              I am a research scholar focused on designing AI systems that are accurate, resource-aware, and ready for deployment in real environments.
+              My work explores deep learning models for disease detection, edge AI inference, and intelligent monitoring platforms.
+            </p>
+          </article>
+          <article class="glass info-card reveal">
+            <h3>Core Skills</h3>
+            <div class="tag-grid">
+              <span>Artificial Intelligence</span>
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>Computer Vision</span>
+              <span>Edge AI</span>
+              <span>Model Optimization</span>
+              <span>Python</span>
+              <span>TensorFlow</span>
+              <span>PyTorch</span>
+              <span>OpenCV</span>
+            </div>
+          </article>
+          <article class="glass info-card reveal">
+            <h3>Technologies</h3>
+            <div class="tag-grid">
+              <span>YOLO</span>
+              <span>CUDA</span>
+              <span>Embedded Systems</span>
+              <span>Data Analytics</span>
+              <span>IoT Integration</span>
+              <span>Scikit-learn</span>
+              <span>Flask</span>
+              <span>GitHub</span>
+              <span>Research Writing</span>
+              <span>Experiment Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work and prototype systems</h2>
+        </div>
+        <div class="card-grid">
+          <article class="glass project-card reveal">
+            <h3>Plant Disease Detection System</h3>
+            <p>Deep learning based disease classification workflow for crop leaves with image preprocessing, feature extraction, and explainable predictions.</p>
+            <div class="card-footer">
+              <span>Computer Vision</span>
+              <a href="https://github.com/username/plant-disease-detection" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+          <article class="glass project-card reveal">
+            <h3>Edge-Assisted Environmental Monitoring</h3>
+            <p>Distributed sensing and lightweight inference pipeline for monitoring environmental conditions with edge-first alerts and dashboard integration.</p>
+            <div class="card-footer">
+              <span>Edge AI</span>
+              <a href="https://github.com/username/edge-environment-monitoring" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+          <article class="glass project-card reveal">
+            <h3>Real-Time Vision Analytics</h3>
+            <p>Optimized video inference stack for object recognition and scene interpretation in constrained deployment scenarios.</p>
+            <div class="card-footer">
+              <span>Deep Learning</span>
+              <a href="https://github.com/username/realtime-vision-analytics" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research</p>
+          <h2>Focus areas shaping my work</h2>
+        </div>
+        <div class="card-grid research-grid">
+          <article class="glass research-card reveal">
+            <h3>Intelligent Systems</h3>
+            <p>Designing adaptive AI systems that combine perception, reasoning, and efficient deployment strategies.</p>
+          </article>
+          <article class="glass research-card reveal">
+            <h3>Environmental Monitoring</h3>
+            <p>Using machine learning and sensing data to improve monitoring, forecasting, and responsive interventions.</p>
+          </article>
+          <article class="glass research-card reveal">
+            <h3>Edge AI Systems</h3>
+            <p>Exploring low-latency, low-power inference architectures for on-device intelligence and field-ready deployments.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Publications</p>
+          <h2>Papers, thesis, and academic output</h2>
+        </div>
+        <div class="timeline">
+          <article class="glass timeline-item reveal">
+            <p class="timeline-year">2026</p>
+            <h3>Edge-Assisted AI Frameworks for Plant Disease Intelligence</h3>
+            <p>Ongoing thesis work focused on efficient computer vision systems for agricultural diagnostics and assistive decision support.</p>
+          </article>
+          <article class="glass timeline-item reveal">
+            <p class="timeline-year">2025</p>
+            <h3>Research Paper on Deep Learning for Environmental Monitoring</h3>
+            <p>Study exploring intelligent monitoring systems that integrate sensor streams with deep learning based predictive models.</p>
+          </article>
+          <article class="glass timeline-item reveal">
+            <p class="timeline-year">2024</p>
+            <h3>Conference Presentation on Resource-Efficient Computer Vision</h3>
+            <p>Presented work on accelerating deployable vision models for edge scenarios with practical accuracy-performance tradeoffs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s connect and collaborate</h2>
+          <p>Open to research collaborations, applied AI projects, and academic or industry conversations around intelligent systems.</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="glass contact-card reveal">
+            <h3>Email</h3>
+            <a href="mailto:jadumani@example.com">jadumani@example.com</a>
+          </article>
+          <article class="glass contact-card reveal">
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer">linkedin.com/in/username</a>
+          </article>
+          <article class="glass contact-card reveal">
+            <h3>GitHub</h3>
+            <a href="https://github.com/username" target="_blank" rel="noreferrer">github.com/username</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Jadumani. Built for GitHub Pages.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
