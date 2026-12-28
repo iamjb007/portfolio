@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="works-globe.css">
 </head>
 <body>
   <canvas id="bg-canvas" aria-hidden="true"></canvas>
@@ -131,13 +132,46 @@
     </section>
 
     <section class="section" id="projects">
-      <div class="container">
+      <div class="container works-heading">
         <div class="section-heading reveal">
           <p class="eyebrow">Projects</p>
           <h2>Selected work and prototype systems</h2>
         </div>
+      </div>
+
+      <!-- 3D globe. Tiles are built from every article with data-work on this page. -->
+      <div class="works-globe" id="works-globe" hidden>
+        <canvas aria-hidden="true"></canvas>
+        <span class="works-chip" aria-hidden="true"></span>
+        <div class="works-frame" aria-hidden="true">
+          <p class="works-count"><b>00</b> / <span></span></p>
+          <p class="works-hint">Drag to spin the globe. Select a tile to open it.</p>
+        </div>
+        <div class="works-dock" role="group" aria-label="Works">
+          <button class="works-toggle" type="button" aria-label="Open a work"></button>
+          <div class="works-pane works-filters">
+            <button type="button" data-filter="project" aria-pressed="false">Projects<sup></sup></button>
+            <button type="button" data-filter="research" aria-pressed="false">Research<sup></sup></button>
+            <button type="button" data-filter="publication" aria-pressed="false">Publications<sup></sup></button>
+          </div>
+          <div class="works-pane works-detail">
+            <div aria-live="polite">
+              <h3></h3>
+              <p></p>
+            </div>
+            <div class="works-actions">
+              <a href="#projects"></a>
+              <button class="works-prev" type="button" aria-label="Previous work">&larr;</button>
+              <button class="works-next" type="button" aria-label="Next work">&rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- The works themselves. Also shown as plain cards if WebGL is unavailable. -->
+      <div class="container works-cards">
         <div class="card-grid">
-          <article class="glass project-card reveal">
+          <article class="glass project-card reveal" data-work="project" data-art="leaf">
             <h3>Plant Disease Detection System</h3>
             <p>Deep learning based disease classification workflow for crop leaves with image preprocessing, feature extraction, and explainable predictions.</p>
             <div class="card-footer">
@@ -145,7 +179,7 @@
               <a href="https://github.com/username/plant-disease-detection" target="_blank" rel="noreferrer">GitHub</a>
             </div>
           </article>
-          <article class="glass project-card reveal">
+          <article class="glass project-card reveal" data-work="project" data-art="landscape">
             <h3>Edge-Assisted Environmental Monitoring</h3>
             <p>Distributed sensing and lightweight inference pipeline for monitoring environmental conditions with edge-first alerts and dashboard integration.</p>
             <div class="card-footer">
@@ -153,7 +187,7 @@
               <a href="https://github.com/username/edge-environment-monitoring" target="_blank" rel="noreferrer">GitHub</a>
             </div>
           </article>
-          <article class="glass project-card reveal">
+          <article class="glass project-card reveal" data-work="project" data-art="street">
             <h3>Real-Time Vision Analytics</h3>
             <p>Optimized video inference stack for object recognition and scene interpretation in constrained deployment scenarios.</p>
             <div class="card-footer">
@@ -172,15 +206,15 @@
           <h2>Focus areas shaping my work</h2>
         </div>
         <div class="card-grid research-grid">
-          <article class="glass research-card reveal">
+          <article class="glass research-card reveal" data-work="research" data-art="network">
             <h3>Intelligent Systems</h3>
             <p>Designing adaptive AI systems that combine perception, reasoning, and efficient deployment strategies.</p>
           </article>
-          <article class="glass research-card reveal">
+          <article class="glass research-card reveal" data-work="research" data-art="contours">
             <h3>Environmental Monitoring</h3>
             <p>Using machine learning and sensing data to improve monitoring, forecasting, and responsive interventions.</p>
           </article>
-          <article class="glass research-card reveal">
+          <article class="glass research-card reveal" data-work="research" data-art="chip">
             <h3>Edge AI Systems</h3>
             <p>Exploring low-latency, low-power inference architectures for on-device intelligence and field-ready deployments.</p>
           </article>
@@ -195,17 +229,17 @@
           <h2>Papers, thesis, and academic output</h2>
         </div>
         <div class="timeline">
-          <article class="glass timeline-item reveal">
+          <article class="glass timeline-item reveal" data-work="publication" data-art="thesis">
             <p class="timeline-year">2026</p>
             <h3>Edge-Assisted AI Frameworks for Plant Disease Intelligence</h3>
             <p>Ongoing thesis work focused on efficient computer vision systems for agricultural diagnostics and assistive decision support.</p>
           </article>
-          <article class="glass timeline-item reveal">
+          <article class="glass timeline-item reveal" data-work="publication" data-art="streams">
             <p class="timeline-year">2025</p>
             <h3>Research Paper on Deep Learning for Environmental Monitoring</h3>
             <p>Study exploring intelligent monitoring systems that integrate sensor streams with deep learning based predictive models.</p>
           </article>
-          <article class="glass timeline-item reveal">
+          <article class="glass timeline-item reveal" data-work="publication" data-art="talk">
             <p class="timeline-year">2024</p>
             <h3>Conference Presentation on Resource-Efficient Computer Vision</h3>
             <p>Presented work on accelerating deployable vision models for edge scenarios with practical accuracy-performance tradeoffs.</p>
@@ -248,5 +282,7 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="works-covers.js"></script>
+  <script src="works-globe.js"></script>
 </body>
 </html>
